@@ -1,0 +1,12 @@
+item,target_mass_g,notes
+frame_bottom_top,24,carbon/G10 plates
+optional_prop_guard,20,remove for max endurance
+motors_4x,22,1103/1104 class
+props_4x,4,2.5 inch
+aio_fc_esc,9,25.5x25.5
+receiver,1,ELRS nano
+fpv_camera_vtx,10,nano analog/digital
+battery_2s_450_650,38,XT30
+hardware_wires_straps,11,M2 and silicone wire
+payload,43,reserved payload
+tuning_margin,43,mass reserve

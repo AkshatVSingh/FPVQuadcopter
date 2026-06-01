@@ -1,0 +1,26 @@
+# Nano225 Betaflight-style starting-point notes
+# Verify target, board orientation, motor order, receiver protocol, failsafe, and legal VTX settings before flight.
+# This is intentionally conservative and should be adapted to your actual FC/ESC/receiver.
+
+set gyro_lpf1_static_hz = 300
+set dyn_notch_count = 3
+set dyn_notch_q = 500
+set dterm_lpf1_static_hz = 100
+set motor_pwm_protocol = DSHOT300
+set small_angle = 180
+set runaway_takeoff_prevention = ON
+set failsafe_delay = 4
+set failsafe_off_delay = 10
+
+# Conservative 2.5-inch starting PIDs, adjust after blackbox/flight test
+set p_pitch = 42
+set i_pitch = 70
+set d_pitch = 32
+set p_roll = 40
+set i_roll = 65
+set d_roll = 30
+set p_yaw = 35
+set i_yaw = 65
+set d_yaw = 0
+
+save
